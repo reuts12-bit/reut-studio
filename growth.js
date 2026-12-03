@@ -1,7 +1,7 @@
 /* In-app browser notice, post-recording call to action, sharing the tool, and optional analytics. */
 (()=>{'use strict';
 /* ===== Settings to fill in ===== */
-const GA_ID='';                                   /* Google Analytics 4 ID, e.g. G-XXXXXXXXXX. Empty = no tracking */
+const GA_ID='G-E3DGS63Q8M';                                   /* Google Analytics 4 ID, e.g. G-XXXXXXXXXX. Empty = no tracking */
 const INSTAGRAM='reutcohen.agili';
 const TOOL_URL=location.origin+'/';
 /* =============================== */
