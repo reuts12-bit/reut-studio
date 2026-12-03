@@ -1,0 +1,1 @@
+(()=>{const button=document.getElementById('backToTop');function update(){button.hidden=window.scrollY<240}window.addEventListener('scroll',update,{passive:true});window.addEventListener('pageshow',update);button.onclick=()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});update()})();
